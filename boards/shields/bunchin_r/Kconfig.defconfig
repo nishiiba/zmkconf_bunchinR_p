@@ -1,0 +1,7 @@
+
+if SHIELD_BUNCHIN_R
+
+config ZMK_KEYBOARD_NAME
+    default "bunchin_r"
+
+endif

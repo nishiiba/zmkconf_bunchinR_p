@@ -1,0 +1,4 @@
+
+config SHIELD_BUNCHIN_R
+    def_bool $(shields_list_contains,bunchin_r)
+

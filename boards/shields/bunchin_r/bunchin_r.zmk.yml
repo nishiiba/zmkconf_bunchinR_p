@@ -1,0 +1,11 @@
+
+file_format: "1"
+id: bunchin_r
+name: bunchin_r
+type: shield
+features:
+  - keys
+  - studio
+outputs:
+  - usb
+  - ble
